@@ -46,7 +46,7 @@ The overlay column group covers, at minimum:
 - **Prompt-injection and jailbreak risk.** Whether the system takes attacker-controllable text as input; the mitigations; the red-team evidence.
 - **Human-AI configuration risk.** How the system's output is presented to humans; how automation bias is countered; how the human oversight from EU AI Act Article 14 (chapter 3) is actually implemented.
 
-<!-- needs-research: NIST AI 600-1 enumerates a specific set of gen-AI risk categories with formal names (roughly 12-13 categories in the published profile); the list above is a working subset. Verify the exact enumeration against the published NIST AI 600-1 document and update chapter 2 and exercise-01 with the canonical category names before shipping. -->
+NIST AI 600-1 enumerates twelve canonical categories in total — CBRN information or capabilities, confabulation, dangerous / violent / hateful content, data privacy, environmental impacts, harmful bias and homogenization, human-AI configuration, information integrity, information security, intellectual property, obscene / degrading / abusive content, and value-chain and component integration. The five listed above are the ones the register's working overlay covers at minimum; a row on a system that plausibly implicates any of the remaining seven adds a column for it.
 
 A row on a classical-ML system (a fraud model, a ranking model) has the Gen-AI Profile column group empty and states that in one line. A row on a gen-AI system has it filled in. The register's cover paragraph names which columns apply where so a reviewer does not read the absence of a value as a gap.
 

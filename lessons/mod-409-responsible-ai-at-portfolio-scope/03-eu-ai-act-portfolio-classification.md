@@ -20,7 +20,7 @@ The Act organises AI systems into four tiers with progressively lighter obligati
 
 **Unacceptable-risk systems.** Systems the Act prohibits — practices deemed to pose an unacceptable risk to fundamental rights. Examples in the Act include specific forms of social scoring by public authorities and certain manipulative or exploitative systems. If the engineering read on any portfolio system lands here, the row's escalation is *immediate legal review*, and the launch gate (chapter 5) blocks unconditionally until legal signs off. In practice a well-run enterprise ML portfolio should have zero rows in this tier; a row that lands here means the org is planning something the Act likely does not allow.
 
-<!-- needs-research: the Act's Article 5 enumerates the specific prohibited-practice categories; the exact list has been amended through the legislative process. Verify the current enumeration against the published Official Journal text (Regulation (EU) 2024/1689) and update the enumeration here and in exercise-02 before shipping. -->
+Article 5 of Regulation (EU) 2024/1689 (OJ L, 2024/1689, 12.7.2024) is the binding enumeration of prohibited practices — subliminal / manipulative / deceptive techniques, exploitation of vulnerabilities (age, disability, socio-economic situation), social scoring, predictive policing based solely on profiling, untargeted scraping of facial images, emotion recognition in workplaces and schools, biometric categorisation to infer sensitive attributes, and real-time remote biometric identification in public spaces for law enforcement — with narrow exceptions set out in the article.
 
 **High-risk systems.** Systems that operate in domains the Act designates as high-risk — including specific uses in employment, education, essential services, law enforcement, migration, and certain product-safety-embedded uses. High-risk systems carry the heaviest obligation surface: documented risk management, data-governance controls, transparency to users, human oversight, accuracy / robustness / cybersecurity requirements, and conformity assessment. A row that lands here triggers the multi-artifact obligation set catalogued below.
 
@@ -34,14 +34,12 @@ The tiers are cumulative in the sense that a high-risk system does not escape th
 
 Chapter 5's gate spends most of its energy on high-risk systems, because that is where the obligations that flow from the Act become launch-blocking. The obligation classes, at the level of column labels for the classification table:
 
-- **Risk management.** A documented, iterative risk-management process across the system's lifecycle. This is where the portfolio risk register (chapter 2) does most of the load-bearing work.
-- **Data and data governance.** Training, validation, and test data are governed for relevance, representativeness, and where possible free of errors. This is where the datasheet-for-datasets (chapter 4) is a required artifact rather than an optional one.
-- **Technical documentation and record-keeping.** The system's operation is documented in enough detail that a supervisory authority can assess compliance. Automated logging of relevant events. The model card (chapter 4) is a core piece of this.
-- **Transparency and provision of information to users.** The deploying user of the system understands its intended purpose, its performance characteristics, and its limitations.
-- **Human oversight.** The system is designed to be effectively overseen by humans — the oversight interfaces, the escalation paths, the ability to intervene. This is often the obligation that reshapes the product design most.
-- **Accuracy, robustness, and cybersecurity.** The system meets appropriate accuracy targets, is robust to errors and inconsistencies, and is protected against attempts to alter its use, behaviour, or output.
-
-<!-- needs-research: the specific article numbers for the six obligation classes above (Articles 9, 10, 11-12, 13, 14, 15 are the commonly cited mapping) should be verified against the final Official Journal text of Regulation (EU) 2024/1689 before naming them by number in student-facing content. This chapter deliberately cites obligation *classes* by description rather than by article number for that reason; add the article numbers once verified. -->
+- **Risk management (Article 9).** A documented, iterative risk-management process across the system's lifecycle. This is where the portfolio risk register (chapter 2) does most of the load-bearing work.
+- **Data and data governance (Article 10).** Training, validation, and test data are governed for relevance, representativeness, and where possible free of errors. This is where the datasheet-for-datasets (chapter 4) is a required artifact rather than an optional one.
+- **Technical documentation and record-keeping (Articles 11 and 12).** The system's operation is documented in enough detail that a supervisory authority can assess compliance. Automated logging of relevant events. The model card (chapter 4) is a core piece of this.
+- **Transparency and provision of information to deployers (Article 13).** The deploying user of the system understands its intended purpose, its performance characteristics, and its limitations.
+- **Human oversight (Article 14).** The system is designed to be effectively overseen by humans — the oversight interfaces, the escalation paths, the ability to intervene. This is often the obligation that reshapes the product design most.
+- **Accuracy, robustness, and cybersecurity (Article 15).** The system meets appropriate accuracy targets, is robust to errors and inconsistencies, and is protected against attempts to alter its use, behaviour, or output.
 
 Each of the six obligation classes maps to specific artifacts the launch gate requires and specific evaluations the register cites. Chapter 5 walks the mapping in gate-charter form.
 

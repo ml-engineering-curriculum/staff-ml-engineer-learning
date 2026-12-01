@@ -48,6 +48,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 ## Your ladder
 
 - **Before this role:** [Training Pipeline Engineer](https://github.com/ml-engineering-curriculum/training-pipeline-engineer-learning)
+- **Alongside it (same level):** [Computer Vision Engineer](https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning), [Recommendation Systems Engineer](https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-learning), [Robotics ML Engineer](https://github.com/ml-engineering-curriculum/robotics-ml-engineer-learning)
 - **After this role:** [Principal Machine Learning Engineer](https://github.com/ml-engineering-curriculum/principal-ml-engineer-learning)
 
 ## Scenario: One model upgrade, six orgs

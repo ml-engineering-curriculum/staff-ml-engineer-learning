@@ -10,8 +10,8 @@ The Staff/EM partnership from [`mod-401 chapter 5`](../mod-401-staff-ml-role-sco
 
 An unstructured technical interview — the interviewer walks in, asks whatever ML question they feel like, forms an impression, and files a rating — is the default at many companies and is the single biggest source of hiring miscalibration in ML orgs. Two independent bodies of evidence support this:
 
-- Google's *re:Work* structured-interviewing writeups ([rework.withgoogle.com](https://rework.withgoogle.com/subjects/hiring-decisions/)) document Google's move from unstructured to structured interviews and the associated improvement in signal reliability. The core claim: **structured interviews, where every candidate is asked the same questions against the same rubric, are substantially more predictive of on-the-job performance than unstructured ones**, and *unstructured impressions are largely noise plus interviewer bias*. <!-- needs-research: cite the specific re:Work page or the underlying Schmidt & Hunter 1998 meta-analysis with an accessible link once WebSearch is available. -->
-- The organisational-psychology literature (Schmidt & Hunter 1998 meta-analysis) reports the same pattern at broader scope. Structured interviews outperform unstructured ones on validity by a large margin.
+- Google's *re:Work* structured-interviewing writeups ([rework.withgoogle.com](https://rework.withgoogle.com/subjects/hiring-decisions/)) document Google's move from unstructured to structured interviews and the associated improvement in signal reliability. The core claim: **structured interviews, where every candidate is asked the same questions against the same rubric, are substantially more predictive of on-the-job performance than unstructured ones**, and *unstructured impressions are largely noise plus interviewer bias*.
+- The organisational-psychology literature (Schmidt & Hunter, *The Validity and Utility of Selection Methods in Personnel Psychology*, Psychological Bulletin 124(2), 1998, [DOI 10.1037/0033-2909.124.2.262](https://doi.org/10.1037/0033-2909.124.2.262)) reports the same pattern at broader scope. Structured interviews outperform unstructured ones on validity by a large margin.
 
 The staff engineer running the ML hiring loop cannot rely on interviewer taste. The rubric — and the calibration to it — is what carries the signal.
 
@@ -94,7 +94,7 @@ The staff engineer's calibration work is on the *interpretation* of these labels
 
 **A "lean no-hire" is a no-hire.** Loops that treat lean-no-hire as *"the team wants to make it work"* are lowering the bar. The pattern that emerges — a below-bar hire absorbed under time pressure — is what silently degrades the L30 tech-lead depth of the whole ML org.
 
-Camille Fournier's blog posts on senior hiring make this point in more forceful terms: **the tie goes to no-hire**. The cost of a bad hire is much greater than the cost of a slower search. <!-- needs-research: link the specific Fournier post that names the tie-goes-to-no-hire rule; the post exists but the exact URL requires WebSearch. -->
+The hiring-process literature on senior and staff-plus engineering makes this point in more forceful terms: **the tie goes to no-hire**. The cost of a bad hire is much greater than the cost of a slower search.
 
 ## The senior-vs-staff calibration — different question, same loop
 

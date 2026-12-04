@@ -14,7 +14,7 @@ Pairs with chapter 6. Reads against exercise-01's roadmap Section 6 (peer-platfo
 - Chapter 03 — the exec one-pager structure; the trade-offs section of the exec one-pager (from exercise-02) is where this doc's reversibility-class and TCO framing lands for the exec audience.
 - mod-405 chapter 3 — the build-vs-adopt seven-criterion weighted rubric, if the vendor decision is an MLOps vendor at the mod-405 boundary. The MLOps vendor case in exercise-05 reads against the exercise-01 verdict from mod-405 where applicable.
 - mod-407 — the TCO model this exercise's five-question framework question 3 depends on. If the learner has completed mod-407 exercise-01 or exercise-02, that model is the input to this doc's TCO section.
-- Recommended: the [1997 Amazon shareholder letter](https://s2.q4cdn.com/299287126/files/doc_financials/annual/Shareholderletter97.pdf) for the Type 1 / Type 2 framing; Martin Fowler's [Utility vs. Strategic Dichotomy](https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html); a Wardley Maps intro on the utility / product / custom axis. <!-- needs-research: verify a durable Wardley Maps URL once WebSearch is available. -->
+- Recommended: the [1997 Amazon shareholder letter](https://s2.q4cdn.com/299287126/files/doc_financials/annual/Shareholderletter97.pdf) for the Type 1 / Type 2 framing; Martin Fowler's [Utility vs. Strategic Dichotomy](https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html); Simon Wardley's [*On being lost*](https://medium.com/wardleymaps/on-being-lost-2ef5f05eb1ec) (chapter 1 of the Wardley Maps Medium series) as the intro on the utility / product / custom axis.
 
 ## Choose the vendor decision
 

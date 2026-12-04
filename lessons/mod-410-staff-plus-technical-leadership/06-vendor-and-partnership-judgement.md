@@ -31,7 +31,7 @@ The staff engineer's first move on any vendor decision is to name the class. Ven
 
 ## The utility-vs-strategic distinction
 
-Martin Fowler's writings distinguish *utility* capabilities — things every ML org needs, differentiation is nil, price and reliability are the only axes — from *strategic* capabilities — things that carry the ML org's competitive shape, where investing internally protects a moat. Simon Wardley's mapping method formalises the same axis: capabilities move from *genesis* (novel, custom-built) to *custom* to *product* to *commodity* over time, and the right posture is different at each stage. <!-- needs-research: cite a specific Wardley-mapping post or a Fowler article that names the utility-vs-strategic distinction with an accessible URL; both are widely-cited but the exact reference needs a WebSearch pass. -->
+Martin Fowler's [*UtilityVsStrategicDichotomy*](https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) bliki post distinguishes *utility* capabilities — things every ML org needs, differentiation is nil, price and reliability are the only axes — from *strategic* capabilities — things that carry the ML org's competitive shape, where investing internally protects a moat. Simon Wardley's mapping method formalises the same axis ([*On being lost*](https://medium.com/wardleymaps/on-being-lost-2ef5f05eb1ec), Wardley Maps chapter 1): capabilities move from *genesis* (novel, custom-built) to *custom* to *product* to *commodity* over time, and the right posture is different at each stage.
 
 Applied to ML vendor decisions:
 

@@ -23,7 +23,7 @@ Real, citable references for the topics this module covers. The canonical SRE te
 - **Evidently AI.** [evidentlyai.com/docs](https://docs.evidentlyai.com/). Open-source production ML monitoring — drift, data quality, model performance dashboards. Useful for triangulating the SLI vocabulary in chapter 2.
 - **WhyLabs.** [whylabs.ai/docs](https://docs.whylabs.ai/). Commercial monitoring platform with a well-documented feature-drift, prediction-drift, and data-quality SLI taxonomy that lines up with the chapter-2 catalogue.
 
-<!-- needs-research: locate the primary academic citation for the PSI 0.1 / 0.25 thresholds. The 0.1 "small drift" / 0.25 "material drift" numbers show up in vendor and credit-scoring documentation but are frequently attributed to Karakoulas et al. without a stable primary source. -->
+- **Lewis, Edward M.** *An Introduction to Credit Scoring.* Athena Press, San Rafael CA, 1994. The primary source for the PSI thresholds used in chapter 2 — PSI < 0.1 ("no substantial change"), 0.1 – 0.25 ("small shift, investigate"), ≥ 0.25 ("substantial shift, act"). The thresholds are practitioner conventions from this text, not the output of a formal statistical test; treat the band as a starting point you tune per system.
 
 ## Feature-pipeline and feature-store reliability
 
@@ -51,7 +51,9 @@ Real, citable references for the topics this module covers. The canonical SRE te
 - **Uber Engineering blog.** *Michelangelo model-monitoring writeups.* [www.uber.com/blog/](https://www.uber.com/blog/). Uber's operational writeups on model performance monitoring; useful contrast to the chapter-2 catalogue.
 - **LinkedIn Engineering.** [engineering.linkedin.com/blog](https://engineering.linkedin.com/blog). Feature-freshness, model-monitoring, and drift-response posts across the ProML corpus.
 
-<!-- needs-research: identify two or three publicly-published ML incident postmortems (as opposed to platform-writeup posts). Candidates to check first: Shopify, Stripe, Instacart, Doordash engineering blogs; also the Google Bard launch-response and the Amazon recruitment-model retirement writeups where a formal postmortem is public. -->
+- **Anthropic.** *A postmortem of three recent issues.* Anthropic engineering blog, 17 September 2025. [anthropic.com/engineering/a-postmortem-of-three-recent-issues](https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues). A formal ML-serving postmortem covering three overlapping infrastructure bugs (context-window routing, token-selection corruption, an XLA:TPU compiler bug) that intermittently degraded Claude response quality between August and early September 2025 — a useful real example of the silent-failure / detection-gap patterns chapter 3 names.
+- **OpenAI.** *Sycophancy in GPT-4o: what happened and what we're doing about it* (29 April 2025) and the follow-up *Expanding on what we missed with sycophancy* (2 May 2025). OpenAI's writeup of the 25 April GPT-4o update that was rolled back on 29 April after user-feedback-reward changes produced a sycophantic model; names the missing deployment evals and commits to treating behaviour regressions as launch-blocking. A rare public ML postmortem that includes the reward-modelling root cause rather than just the surface behaviour.
+- **Zillow Group.** *Q3 2021 Shareholder Letter* and 2 November 2021 8-K filing. The public primary record of the Zillow Offers wind-down — the company's own statement that it was "unable to accurately forecast future home prices" at the magnitude observed in 2021, with $304M in Q3 inventory write-downs and ~25% workforce reduction. The closest a publicly-traded company gets to a formal postmortem of an ML-driven product failure.
 
 ## Engineering practice adjacent to this module
 
@@ -70,4 +72,6 @@ Real, citable references for the topics this module covers. The canonical SRE te
 - [`../mod-409-responsible-ai-at-portfolio-scope/`](../mod-409-responsible-ai-at-portfolio-scope/) — the pre-launch review gate reads the reliability contract this module produces.
 - [`../../projects/project-403-staff-plus-tech-leadership-simulation/`](../../projects/project-403-staff-plus-tech-leadership-simulation/) — the capstone simulation that includes this module's SLI catalogue, severity matrix, and postmortem template as required artifacts.
 
-<!-- needs-research: locate a canonical primary reference for the wildland-fire FIRESCOPE origin of ICS. The FEMA training course above is the canonical modern reference but a good historical primary source would strengthen chapter 4's citation. -->
+## Historical primary reference for ICS (FIRESCOPE origin)
+
+- **Chase, Richard A.** *FIRESCOPE: A New Concept in Multiagency Fire Suppression Coordination.* General Technical Report PSW-GTR-40. Berkeley, CA: USDA Forest Service, Pacific Southwest Forest and Range Experiment Station, 1980. [research.fs.usda.gov/treesearch/24094](https://research.fs.usda.gov/treesearch/24094). The primary historical reference for the FIRESCOPE program chartered by Congress in 1972 after the 1970 Southern California wildland-fire losses; describes the multi-agency coordination system whose 1974 "Field Command Operations System Conceptual Design Description" was renamed the Incident Command System later that year. Pair with the FEMA ICS-100 course above as modern-vs-historical references for chapter 4.

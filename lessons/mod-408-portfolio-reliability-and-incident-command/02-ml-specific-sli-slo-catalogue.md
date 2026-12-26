@@ -29,9 +29,7 @@ The catalogue has five families. Each family maps back to a failure class from c
 
 **The SLI.** A measurement of how far the currently-serving model's *prediction distribution* has moved from the training or reference distribution. Common concrete SLIs: **Population Stability Index (PSI)** on the score distribution, **KL divergence** between serving and training score histograms, **Kolmogorov-Smirnov** statistic on the score CDF. Pick one per system and hold it; do not accept two SLIs measuring nominally the same thing.
 
-**The SLO.** Formulated as a bound — "PSI ≤ 0.1 on the daily rolling window" is a plausible starting point; 0.1 is the widely-cited "small drift" threshold in the credit-scoring literature (Karakoulas et al., "Population Stability Index and its usefulness", is the frequently-cited but hard-to-primary-source reference; the 0.1 / 0.25 thresholds show up in most vendor documentation and predate that reference).
-
-<!-- needs-research: locate the primary academic citation for the PSI 0.1 / 0.25 thresholds; the number circulates without a clean primary. -->
+**The SLO.** Formulated as a bound — "PSI ≤ 0.1 on the daily rolling window" is a plausible starting point; 0.1 is the widely-cited "small drift" threshold in the credit-scoring literature. The thresholds (PSI < 0.1 "no significant change", 0.1–0.25 "small/moderate change", ≥ 0.25 "substantial change") were originally proposed in Lewis, E.M., *An Introduction to Credit Scoring* (Athena Press, 1994) and are practitioner conventions rather than the output of a formal statistical test — treat them as the starting band, not a hard rule.
 
 **The error-budget policy.** When PSI ≥ 0.1, the model enters "yellow" — no new experiments, retraining accelerated. When PSI ≥ 0.25, "red" — the model is a candidate for rollback to a prior checkpoint and the launch is frozen. Chapter 3's severity matrix reads directly off these thresholds.
 
